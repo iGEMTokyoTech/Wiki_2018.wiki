@@ -6,4 +6,4 @@
 
 - [Duke 2017: HIV Rapid Diagnostic Test Using Grffithsin](http://2017.igem.org/Team:Duke)
 
-- []()
+- [Freiberg 2010: Viral Bioware](http://2010.igem.org/Team:Freiburg_Bioware)
