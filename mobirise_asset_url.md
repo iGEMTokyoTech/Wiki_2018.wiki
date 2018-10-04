@@ -9,5 +9,5 @@ http://2018.igem.org/Team:Tokyo_Tech/mobirise/tether/tether-min-js
 http://2018.igem.org/Team:Tokyo_Tech/mobirise/theme/css/style-css
 http://2018.igem.org/Template:Tokyo_Tech/mobirise/theme/js/script-js
 
-http://2018.igem.org/Team:Tokyo_Tech/mobirise/touchswipe/jquery.touch-swipe-min-js
+http://2018.igem.org/Team:Tokyo_Tech/mobirise/touchswipe/jquery-touch-swipe-min-js
 http://2018.igem.org/Team:Tokyo_Tech/mobirise/viewportchecker/jquery-viewportchecker-js
