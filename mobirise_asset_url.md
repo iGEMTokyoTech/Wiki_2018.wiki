@@ -1,0 +1,1 @@
+http://2018.igem.org/Template:Tokyo_Tech/mobirise/smoothscroll/smooth-scroll.js?
